@@ -1,0 +1,71 @@
+# ===== SECRETS (never commit) =====
+google-services.json
+GoogleService-Info.plist
+lib/firebase_options.dart
+.env
+.env.*
+*.pem
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+firmware/secrets.h
+
+# ===== Android signing =====
+android/key.properties
+*.jks
+*.keystore
+
+# ===== Flutter / Dart =====
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock.bak
+*.g.dart.bak
+
+# ===== Android =====
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/captures/
+*.apk
+*.aab
+
+# ===== iOS (if generated) =====
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# ===== Firebase =====
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+.firebaserc.local
+
+# ===== Cloud Functions (Node) =====
+functions/node_modules/
+functions/lib/
+functions/*.log
+node_modules/
+
+# ===== Arduino / ESP32 =====
+firmware/build/
+*.elf
+*.bin
+*.map
+
+# ===== IDE / OS =====
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== Logs / temp =====
+*.log
+*.tmp

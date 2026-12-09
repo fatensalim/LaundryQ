@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "unlock": {
+      "$machineId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "machines": {
+      "$machineId": {
+        "sensorOn": {
+          ".read": "auth != null",
+          ".write": "auth != null"
+        }
+      }
+    },
+    ".read": false,
+    ".write": false
+  }
+}

@@ -1,0 +1,45 @@
+name: laundryq
+description: "LaundryQ - A Digital Queue Management System for Shared Laundry Facilities"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.2
+  intl: ^0.19.0
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+  audioplayers: ^6.1.0
+
+  # --- Firebase ---
+  # LaundryQ was designed around Firestore + Firebase Realtime Database
+  # (see /docs/firebase_schema.md). Run `flutterfire configure` first so
+  # lib/firebase_options.dart exists, then these are ready to use.
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_database: ^11.1.4
+  file_picker: 8.0.0
+  file_saver: ^0.4.0
+  # cloud_functions: ^5.1.4  # only needed if you move the queue-timeout /
+  #   cycle-completion logic server-side (see data_service.dart's class
+  #   doc comment) — not required to run the app as shipped, and Cloud
+  #   Functions requires the paid "Blaze" billing plan.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Drop bell.mp3 / chime.mp3 / melody.mp3 in here — see
+    # assets/sounds/README.md for exact filenames and where to get free,
+    # properly-licensed sound effects.
+    - assets/sounds/

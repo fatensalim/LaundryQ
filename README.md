@@ -29,8 +29,3 @@ LaundryQ fixes this by combining a digital first-in-first-out queue with physica
 - **User:** searches laundromats, joins queues, flags faulty machines, reports wrong information.
 - **Laundry Manager:** registers and manages one or more laundromats, disables faulty machines, handles reports.
 - **Administrator:** approves or rejects laundromat and manager registrations.
-
-
-## About
-
-Final Year Project by Faten Fatehah binti Salim, Faculty of Computing, Universiti Malaysia Pahang Al-Sultan Abdullah.
